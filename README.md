@@ -14,6 +14,7 @@ This package re-exports the latest, most common code lists from the following sp
 *   [**`electronic-address-scheme`**](https://www.npmjs.com/package/electronic-address-scheme): Provides the Electronic Address Scheme (EAS) codes.
 *   [**`un-ece-recommendation`**](https://www.npmjs.com/package/un-ece-recommendation): Provides code lists for units of measure (Rec. 20) and packaging types (Rec. 21).
 *   [**`untdid`**](https://www.npmjs.com/package/untdid): Provides various code lists from the United Nations Trade Data Interchange Directory.
+*   [**`vat-exemption-reasons`**](https://www.npmjs.com/package/vat-exemption-reasons): Provides the VAT Exemption Reasons (VATEX) codes.
 
 ## RechnungsAPI
 
@@ -43,7 +44,8 @@ import {
   REC_20,
   REC_21,
   UNTDID_1001,
-  UNTDID_5305
+  UNTDID_5305,
+  VATEX
 } from 'e-invoice-codes';
 
 // Example: Get the latest Electronic Address Scheme codes
@@ -82,6 +84,22 @@ console.log('Tax Category Codes:', UNTDID_5305);
 //   },
 //   ...
 // ]
+
+// Example: Get VATEX (VAT exemption reasons)
+console.log('VAT Exemption Reasons:', VATEX);
+// [
+//   {
+//   	code: "VATEX-EU-79-C",
+//   	name: "Exempt based on article 79, point c of Council Directive 2006/112/EC",
+//   	description: "Repayment handling context"
+//   },
+//   {
+//   	code: "VATEX-EU-AE",
+//   	name: "Reverse charge",
+//   	description: "Only use with VAT category code AE"
+//   },
+//   ...
+// ]
 ```
 
 ## Included Code Lists
@@ -96,6 +114,10 @@ This package re-exports the latest versions of the following code lists:
 
 *   **`REC_20`**: UN/ECE Recommendation N°20 - Codes for Units of Measure.
 *   **`REC_21`**: UN/ECE Recommendation N°21 - Codes for package types.
+
+#### From `vat-exemption-reasons`
+
+*   **`VATEX`**: VAT Exemption Reasons, used to specify the legal basis for VAT exemptions on invoices.
 
 #### From `untdid`
 
@@ -116,4 +138,5 @@ While this package provides the most recent and common code lists, you might nee
 *   `npm install electronic-address-scheme`
 *   `npm install un-ece-recommendation`
 *   `npm install untdid`
+*   `npm install vat-exemption-reasons`
 

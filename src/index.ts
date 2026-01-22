@@ -3,6 +3,8 @@ export { EAS_5 as EAS } from "electronic-address-scheme/5";
 export { REC_20_3 as REC_20 } from "un-ece-recommendation/20/3";
 export { REC_21_3 as REC_21 } from "un-ece-recommendation/21/3";
 
+export { VATEX_2 as VATEX } from "vat-exemption-reasons/2";
+
 export { UNTDID_1001_4 as UNTDID_1001 } from "untdid/1001/4";
 export { UNTDID_1153_3 as UNTDID_1153 } from "untdid/1153/3";
 export { UNTDID_2005_4 as UNTDID_2005 } from "untdid/2005/4";
